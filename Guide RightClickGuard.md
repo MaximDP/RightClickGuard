@@ -1,37 +1,26 @@
-# RightClickGuard — guide rapide
+# RightClickGuard: quick start guide
 
 ## Installation
 
-1. Quittez toute ancienne version de RightClickGuard.
-2. Compilez depuis les sources (voir README), puis ouvrez `dist/RightClickGuard.app`.
-3. Choisissez **Installer et ouvrir à la connexion**. RightClickGuard se copie
-   une seule fois dans votre dossier `~/Applications`, puis se relance depuis
-   cet emplacement permanent.
-4. Dans **Réglages Système > Confidentialité et sécurité > Accessibilité**,
-   autorisez **RightClickGuard**. L'icône devient verte dès que la protection
-   fonctionne.
+1. Quit any previous version of RightClickGuard.
+2. Build the app from source (see the [README](README.md)), then open `dist/RightClickGuard.app`.
+3. Select **Install and launch at login** (`Installer et ouvrir à la connexion`). RightClickGuard copies itself once to your `~/Applications` folder, then relaunches from that permanent location.
+4. In **System Settings > Privacy & Security > Accessibility**, grant permission to **RightClickGuard**. The icon turns green as soon as protection is active.
 
-L'application est signée localement, sans notarisation. Consultez les réglages de confidentialité et de sécurité si macOS la bloque.
+The app is locally signed, but is not notarized. Check your Privacy & Security settings if macOS prevents it from opening. The current interface is in French; original menu labels are included for reference.
 
-## Fonctionnement
+## How it works
 
-- Le premier clic droit est transmis normalement.
-- Tout nouveau clic droit produit dans la seconde qui suit est bloqué.
-- Le clic gauche, la molette et les mouvements de souris ne sont pas modifiés.
-- Le menu permet de choisir un délai entre 0,25 et 2 secondes, de suspendre la
-  protection et de voir le nombre de clics parasites bloqués.
-- **Ouvrir à la connexion** reste activé entre les sessions. L'installation
-  n'est faite qu'une fois ; il n'est plus nécessaire de conserver ou de rouvrir
-  l'archive téléchargée.
+- The first right-click is passed through normally.
+- Any additional right-click within the next second is blocked.
+- Left-clicks, scrolling, and mouse movement are unaffected.
+- The menu lets you choose a delay between 0.25 and 2 seconds, pause protection, and see the number of unwanted clicks blocked.
+- **Launch at login** (`Ouvrir à la connexion`) remains enabled across sessions. Installation is only needed once; you do not need to keep or reopen the downloaded archive.
 
-Un délai d'une seconde empêche aussi volontairement un double-clic droit rapide.
-Si cela gêne votre usage, essayez 0,5 seconde depuis le menu.
+A one-second delay also intentionally prevents rapid right-button double-clicks. If this gets in your way, try setting the delay to 0.5 seconds.
 
-## Désinstallation
+## Uninstalling
 
-Décochez **Ouvrir à la connexion**, quittez RightClickGuard depuis son menu, puis placez l'application dans la
-Corbeille. Vous pouvez ensuite retirer son autorisation dans les réglages
-d'accessibilité.
+Disable **Launch at login** (`Ouvrir à la connexion`), quit RightClickGuard from its menu, and move the application to the Trash. You can then revoke its permission in Accessibility settings.
 
-RightClickGuard fonctionne entièrement en local, sans connexion Internet ni
-collecte de données.
+RightClickGuard runs entirely locally, with no internet connection or data collection.

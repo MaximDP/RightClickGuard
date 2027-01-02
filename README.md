@@ -1,39 +1,35 @@
 # RightClickGuard
 
-RightClickGuard est un petit utilitaire macOS de barre des menus. Il laisse passer
-le premier clic droit, puis ignore les nouveaux clics droits pendant une seconde
-afin de filtrer les faux contacts d'une souris défectueuse.
+RightClickGuard is a lightweight macOS menu bar utility. It lets the first right-click through, then ignores subsequent right-clicks for one second to filter accidental duplicate inputs from a faulty mouse.
 
-## Utilisation
+## Getting started
 
-1. Compiler l'application avec les instructions ci-dessous, puis ouvrir `dist/RightClickGuard.app`.
-2. Choisir **Installer et ouvrir à la connexion**. L'application se copie une
-   seule fois dans `~/Applications` et se relance depuis cet emplacement stable.
-3. Autoriser RightClickGuard dans **Réglages Système > Confidentialité et
-   sécurité > Accessibilité**.
-4. L'icône de souris dans la barre des menus devient verte quand la protection
-   est active.
+1. Build the app from source using the instructions below, then open `dist/RightClickGuard.app`.
+2. Select **Install and launch at login** (`Installer et ouvrir à la connexion`). The app copies itself once to `~/Applications` and relaunches from that permanent location.
+3. Grant RightClickGuard permission in **System Settings > Privacy & Security > Accessibility**.
+4. The mouse icon in the menu bar turns green when protection is active.
 
-L'application est signée localement (signature ad hoc), sans notarisation. Si macOS bloque son ouverture, consultez les réglages de confidentialité et de sécurité ; n'autorisez l'application qu'après avoir examiné les sources.
+The app is locally signed (ad hoc), but is not notarized. If macOS prevents it from opening, check your Privacy & Security settings and allow the app only after reviewing its source code.
 
-Le délai par défaut est de 1 seconde. Le menu permet de choisir 0,25, 0,5, 1,
-1,5 ou 2 secondes, de suspendre la protection et de voir combien de clics ont
-été filtrés. **Ouvrir à la connexion** utilise un agent local persistant et ne
-nécessite ni certificat Apple ni réinstallation aux sessions suivantes.
+The default delay is one second. The menu lets you choose 0.25, 0.5, 1, 1.5, or 2 seconds, pause protection, and see how many clicks have been filtered. **Launch at login** (`Ouvrir à la connexion`) uses a persistent local launch agent and requires neither an Apple signing certificate nor reinstallation at subsequent logins.
 
-## Confidentialité
+The current app interface is in French; original menu labels are included here to make setup easier.
 
-Le filtre sélectionne uniquement les événements de clic droit. Le compteur est maintenu en mémoire et le délai choisi est enregistré dans les préférences locales. Aucune télémétrie, connexion réseau ni transmission des événements de souris. L'autorisation d'accessibilité est requise par macOS pour filtrer les clics.
+## Privacy
 
-## Désinstallation
+The filter processes only right-click events. The counter is kept in memory, and the selected delay is saved in local preferences. There is no telemetry, network connection, or transmission of mouse events. macOS requires Accessibility permission to filter clicks.
 
-Décochez **Ouvrir à la connexion**, quittez le programme, supprimez l'application et retirez son autorisation d'accessibilité.
+## Uninstalling
 
-## Compilation depuis les sources
+Disable **Launch at login** (`Ouvrir à la connexion`), quit the app, delete it, and revoke its Accessibility permission.
 
-macOS 13 ou plus récent et les outils de développement Apple sont nécessaires.
+## Building from source
+
+macOS 13 or later and Apple's developer tools are required.
 
 ```sh
 chmod +x build-app.sh
 ./build-app.sh
 ```
+
+See the [quick start guide](Guide%20RightClickGuard.md) for additional setup and usage details.
